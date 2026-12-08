@@ -10,6 +10,12 @@ Changelog
 <img alt="VidCrop AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.15.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.15.0)
+
+1. feat: Set the minimum watermark avatar size to 10px.
+2. feat: Add tiled watermarks with configurable rotation and spacing.
+3. fix: Fix an issue where the subtitle panel content was initially constrained within the drawer when first opened.
+
 ## [v1.14.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.14.0)
 
 1. feat(subtitles): styled soft tracks with font, bold, and color
