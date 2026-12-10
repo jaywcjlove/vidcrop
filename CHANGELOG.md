@@ -10,6 +10,12 @@ Changelog
 <img alt="VidCrop AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.16.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.16.0)
+
+1. feat: add Fit display mode.
+2. fix: reset Fit to Off when importing a video.
+3. fix: resolve iPhone spatial audio export failure.
+
 ## [v1.15.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.15.0)
 
 1. feat: Set the minimum watermark avatar size to 10px.

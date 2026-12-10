@@ -10,6 +10,12 @@
 <img alt="VidCrop AppStore" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.16.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.16.0)
+
+1. feat: 新增适应画面显示模式。
+2. fix: 导入视频时将适应画面重置关闭。
+3. fix: 修复 iPhone 空间音频导出失败的问题。
+
 ## [v1.15.0](https://github.com/jaywcjlove/vidcrop/releases/tag/v1.15.0)
 
 1. feat: 水印头像尺寸最小值改为 10px 
